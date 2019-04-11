@@ -4,17 +4,17 @@ The concept is a GUI that allows you to tweak the major game settings in a simil
 
 When you click **'Run'** **_rFactory_** will do its clever stuff
 
-* Set the graphics settings (your preferences plus factors like: some tracks are graphics hogs, VR is different to a monitor, if it's not going to rain you don't need raindrops)
-* Set the AI strength (a combination of the overall strength you want but also factoring in how strong the AI are in the car you've selected)
+* Set the graphics settings (your preferences plus factors like: some tracks are graphics hogs; VR is different to a monitor; if it's not going to rain you don't need raindrops)
+* Set the AI strength (a combination of the overall strength you want but also factoring in how strong the AI are in the car you've selected and for the track you picked, how well the AI were designed)
 * Set the driving controls appropriate to the car (so for example if the car has a dogleg gearbox it would set up your shifter for that. Or TC settings or engine management) and appropriate for VR vs. Monitor
 * Set the weather conditions
 * Set the other settings such as damage, time multiplier and so on
 
-It then runs rFactor 2, logging you in to the server if you're racing online. (Hey! It can start up Crew Chief and Discord or TeamSpeak too!)
+**_rFactory_** then runs rFactor 2, logging you in to the server if you're racing online. (Hey! It can start up Crew Chief and Discord or TeamSpeak too!)
 
 Next time, you select a different "scenario" and **_rFactory_** goes and sets up rFactor 2 to run a completely different car/track/opponents/weather selection.
 
-Behind all this are databases with details of all the cars and tracks.  Each car and track has a JSON file with the details **_rFactory_** needs to know.  I'd provide a starting set of these but rely on the rFactor community to add the rest.
+Behind all this are databases with details of all the cars and tracks.  Each car and track has a JSON file with the details **_rFactory_** needs to know.  The data is extracted from rFactor's data files and then run through my "AI" to make some sense of it but that's only a start point, it's up to the rFactor community to edit them and share.
 
 ## Installing and first run
 Download the **rfactory.zip** from the [releases page](../../releases) and unzip it into a new folder (referred to as `<rfactory>` from now on) and run **_rFactory.exe_** There will be a page scrolling away for many seconds as it makes its own data files from your rFactor 2 installation (it only needs to do that once).
@@ -24,13 +24,13 @@ If your rFactor 2 is not installed in the usual place then edit `<rfactory>\Data
 
 `"rF2root": "%ProgramFiles(x86)%/Steam/steamapps/common/rFactor 2"`
 
-The data is extracted from rFactor's data files and then run through my "AI" to make some sense of it but if you right-click an entry you can edit it.  (Warning: you can edit any of the values but it may not work afterwards if you edit the wrong one!)
-
 ## Offline
 Pick the car and track you want. Use the filters at the top and sort by clicking the column headings
 ![Car selection](https://github.com/TonyWhitley/rFactory/blob/master/Documentation/rFactoryCars.JPG)
 
 ![Track selection](https://github.com/TonyWhitley/rFactory/blob/master/Documentation/rFactoryTracks.JPG)
+
+If you right-click an entry you can edit it.  (Warning: at present you can edit any of the values but it may not work afterwards if you edit the wrong one!)
 
 ## Options
 ![Options](https://github.com/TonyWhitley/rFactory/blob/master/Documentation/rFactoryOptions.JPG)
