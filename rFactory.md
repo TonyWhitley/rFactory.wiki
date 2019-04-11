@@ -17,7 +17,7 @@ Next time, you select a different "scenario" and **_rFactory_** goes and sets up
 Behind all this are databases with details of all the cars and tracks.  Each car and track has a JSON file with the details **_rFactory_** needs to know.  I'd provide a starting set of these but rely on the rFactor community to add the rest.
 
 ## Installing and first run
-Download the **rfactory.zip** from the releases page https://github.com/TonyWhitley/rFactory/releases and unzip it into a new folder (referred to as `<rfactory>` from now on) and run **_rFactory.exe_** There will be a page scrolling away for many seconds as it makes its own data files from your rFactor 2 installation (it only needs to do that once).
+Download the **rfactory.zip** from the [releases page](../../releases) and unzip it into a new folder (referred to as `<rfactory>` from now on) and run **_rFactory.exe_** There will be a page scrolling away for many seconds as it makes its own data files from your rFactor 2 installation (it only needs to do that once).
 
 #### 1st gotcha:
 If your rFactor 2 is not installed in the usual place then edit `<rfactory>\Datafiles\favourites\rFactoryConfig.JSON` and change this entry
