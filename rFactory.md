@@ -2,7 +2,7 @@
 
 The concept is a GUI that allows you to tweak the major game settings in a similar way to Assetto Corsa's Content Manager.  Taking offline first: you select which car you want to drive, what and how many opponents and which circuit, all with the aid of filters.  You can then tweak the graphics settings if needed before saving the whole thing as a "scenario".  For online you do much the same (even though car, opponents and circuit are set by the server **_rFactory_** still needs to know) and pick the server you're going to race on.
 
-When you click **Run** **_rFactory_** will do its clever stuff
+When you click **'Run'** **_rFactory_** will do its clever stuff
 
 * Set the graphics settings (your preferences plus factors like: some tracks are graphics hogs, VR is different to a monitor, if it's not going to rain you don't need raindrops)
 * Set the AI strength (a combination of the overall strength you want but also factoring in how strong the AI are in the car you've selected)
