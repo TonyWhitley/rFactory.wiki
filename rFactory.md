@@ -1,4 +1,4 @@
-## An "External UI" for rFactor 2 like AC's "Content Manager"
+## An "External UI" for rFactor 2, like AC's "Content Manager"
 
 The concept is a GUI that allows you to tweak the major game settings in a similar way to Assetto Corsa's Content Manager.  Taking offline first: you select which car you want to drive, what and how many opponents and which circuit, all with the aid of filters.  You can then tweak the graphics settings if needed before saving the whole thing as a "scenario".  For online you do much the same (even though car, opponents and circuit are set by the server **_rFactory_** still needs to know) and pick the server you're going to race on.
 
