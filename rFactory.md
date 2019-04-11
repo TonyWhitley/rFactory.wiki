@@ -1,9 +1,8 @@
-# rFactory
-**An "External UI" for rFactor 2 like AC's "Content Manager"**
+## An "External UI" for rFactor 2 like AC's "Content Manager"
 
-The concept is a GUI that allows you to tweak the major game settings in a similar way to AC's Content Manager.  Taking offline first: you'd select which car you want to drive, what and how many opponents and which circuit, all with the aid of filters.  You can then tweak the graphics settings if needed before saving the whole thing as a "scenario".  For online you do much the same (even though car, opponents and circuit are set by the server **_rFactory_** still needs to know) and pick the server you're going to race on.
+The concept is a GUI that allows you to tweak the major game settings in a similar way to Assetto Corsa's Content Manager.  Taking offline first: you'd select which car you want to drive, what and how many opponents and which circuit, all with the aid of filters.  You can then tweak the graphics settings if needed before saving the whole thing as a "scenario".  For online you do much the same (even though car, opponents and circuit are set by the server **_rFactory_** still needs to know) and pick the server you're going to race on.
 
-When you click Run rFactor will do its clever stuff
+When you click **Run** **_rFactory_** will do its clever stuff
 
 * Set the graphics settings (your preferences plus factors like: some tracks are graphics hogs, VR is different to a monitor, if it's not going to rain you don't need raindrops)
 * Set the AI strength (a combination of the overall strength you want but also factoring in how strong the AI are in the car you've selected)
@@ -11,17 +10,17 @@ When you click Run rFactor will do its clever stuff
 * Set the weather conditions
 * Set the other settings such as damage, time multiplier and so on
 
-It then runs rFactor, logging you in to the server if you're racing online. (Hey! It can start up Crew Chief and Discord or TeamSpeak too!)
+It then runs rFactor 2, logging you in to the server if you're racing online. (Hey! It can start up Crew Chief and Discord or TeamSpeak too!)
 
-Next time, you select a different "scenario" and rFactory goes and sets up rFactor 2 to run a completely different car/track/opponents/weather selection.
+Next time, you select a different "scenario" and **_rFactory_** goes and sets up rFactor 2 to run a completely different car/track/opponents/weather selection.
 
-Behind all this are databases with details of all the cars and tracks.  Each car and track has a JSON file with the details rFactoring needs to know.  I'd provide a starting set of these but rely on the rFactor community to add the rest.
+Behind all this are databases with details of all the cars and tracks.  Each car and track has a JSON file with the details **_rFactory_** needs to know.  I'd provide a starting set of these but rely on the rFactor community to add the rest.
 
 ## Installing and first run
-Download the rfactory.zip from the releases page https://github.com/TonyWhitley/rFactory/releases and unzip it into a new folder (referred to as `<rfactory>` from now on) and run **_rFactory.exe_** There will be a page scrolling away for many seconds as it makes its own data files from your rFactor installation (it only needs to do that once).
+Download the rfactory.zip from the releases page https://github.com/TonyWhitley/rFactory/releases and unzip it into a new folder (referred to as `<rfactory>` from now on) and run **_rFactory.exe_** There will be a page scrolling away for many seconds as it makes its own data files from your rFactor 2 installation (it only needs to do that once).
 
 #### 1st gotcha:
-If your rFactor is not installed in the usual place then edit `<rfactory>\Datafiles\favourites\rFactoryConfig.JSON` and change this entry
+If your rFactor 2 is not installed in the usual place then edit `<rfactory>\Datafiles\favourites\rFactoryConfig.JSON` and change this entry
 
 `"rF2root": "%ProgramFiles(x86)%/Steam/steamapps/common/rFactor 2"`
 
@@ -39,7 +38,7 @@ The only Options that work at present are the **_Other programs to run with rF2_
 Again you can find the commands for the programs in `<rfactory>\Datafiles\favourites\rFactoryConfig.JSON`
 
 ## Scenarios
-Once you've set everything up then the menu **_Scenarios/Save scenario as..._** saves all the options so you can reload it later.  (Also rFactory saves all options in `<rfactory>\Datafiles\scenarioFiles\lastScenario.rFactoryScenarioJSON` every time you close it down and reloads them next time.)
+Once you've set everything up then the menu **_Scenarios/Save scenario as..._** saves all the options so you can reload it later.  (Also **_rFactory_** saves all options in `<rfactory>\Datafiles\scenarioFiles\lastScenario.rFactoryScenarioJSON` every time you close it down and reloads them next time.)
 
 ## Online
 ![Favourite servers](https://github.com/TonyWhitley/rFactory/blob/master/Documentation/rFactoryServers.JPG)
