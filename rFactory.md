@@ -2,7 +2,7 @@
 
 The concept is a GUI that allows you to tweak the major game settings in a similar way to Assetto Corsa's Content Manager.  Taking offline first: you select which car you want to drive, what and how many opponents and which circuit, all with the aid of filters.  You can then tweak the graphics settings if needed before saving the whole thing as a "scenario".  For online you do much the same (even though car, opponents and circuit are set by the server **_rFactory_** still needs to know) and pick the server you're going to race on.
 
-When you click **'Run'** **_rFactory_** will do its clever stuff
+When you click **'Run rFactor 2'** **_rFactory_** will do its clever stuff (this is planned, doesn't exist yet)
 
 * Set the graphics settings (your preferences plus factors like: some tracks are graphics hogs; VR is different to a monitor; if it's not going to rain you don't need raindrops)
 * Set the AI strength (a combination of the overall strength you want but also factoring in how strong the AI are in the car you've selected and for the track you picked, how well the AI were designed)
@@ -10,11 +10,11 @@ When you click **'Run'** **_rFactory_** will do its clever stuff
 * Set the weather conditions
 * Set the other settings such as damage, time multiplier and so on
 
-**_rFactory_** then runs rFactor 2, logging you in to the server if you're racing online. (Hey! It can start up Crew Chief and Discord or TeamSpeak too!)
+Back to what it _does_ already do: **_rFactory_** then runs rFactor 2, logging you in to the server if you're racing online. (Hey! It can start up Crew Chief and Discord or TeamSpeak too!)
 
 Next time, you select a different "scenario" and **_rFactory_** goes and sets up rFactor 2 to run a completely different car/track/opponents/weather selection.
 
-Behind all this are databases with details of all the cars and tracks.  Each car and track has a JSON file with the details **_rFactory_** needs to know.  The data is extracted from rFactor's data files and then run through my "AI" to make some sense of it but that's only a start point, it's up to the rFactor community to edit them and share.
+Behind all this are databases with details of all the cars and tracks.  Each car and track has a JSON file with the details **_rFactory_** needs to know.  The data is extracted from rFactor's data files and then run through my "AI" to make some sense of it but that's only a start point, it's up to the rFactor community to edit them and share.  One of the entries is **F/R/FWD** which is almost impossible to get from the data files. Another is a star rating for you to mark your own personal favourites.
 
 ## Installing and first run
 Download the **rfactory.zip** from the [releases page](../../releases) and unzip it into a new folder (referred to as `<rfactory>` from now on) and run **_rFactory.exe_** There will be a page scrolling away for many seconds as it makes its own data files from your rFactor 2 installation (it only needs to do that once).
