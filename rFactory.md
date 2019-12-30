@@ -14,7 +14,7 @@ Back to what it _does_ already do: **_rFactory_** then runs rFactor 2, logging y
 
 Next time, you select a different "scenario" and **_rFactory_** goes and sets up rFactor 2 to run a completely different car/track/opponents/weather selection.
 
-Behind all this are databases with details of all the cars and tracks.  Each car and track has a JSON file with the details **_rFactory_** needs to know.  The data is extracted from rFactor's data files and then run through my "AI" to make some sense of it but that's only a start point, it's up to the rFactor community to edit them and share.  One of the entries is **F/R/FWD** which is almost impossible to get from the data files. Another is a star rating for you to mark your own personal favourites.
+Behind all this are databases with details of all the cars and tracks.  Each car and track has a JSON file with the details **_rFactory_** needs to know.  The data is extracted from rFactor's data files and then run through my "AI" to make some sense of it but that's only a start point, it's up to the rFactor community to edit them and share.  One of the entries is **F/R/FWD** which is possible to get from the data files for some cars but not others. Another is a star rating for you to mark your own personal favourites.
 
 ## Installing and first run
 Download the **rfactory.zip** from the [releases page](../../releases) and unzip it into a new folder (referred to as `<rfactory>` from now on) and run **_rFactory.exe_** There will be a page scrolling away for many seconds as it makes its own data files from your rFactor 2 installation (it only needs to do that once).
